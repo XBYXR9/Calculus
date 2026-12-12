@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+ios/
+android/
+
+# course material: copyrighted, personal review only, never commit
+course/
+*.zip
+*.pdf
+
+# misc
+.DS_Store
+*.log
+.env*
+coverage/
