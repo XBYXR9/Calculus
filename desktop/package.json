@@ -1,0 +1,49 @@
+{
+  "name": "calculus-gym-desktop",
+  "productName": "Calculus Gym",
+  "version": "1.0.0",
+  "description": "Calculus Gym: offline exam trainer for Analysis",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "export": "cd .. && npx expo export --platform web --output-dir desktop/app",
+    "start": "npm run export && electron .",
+    "dist": "npm run export && electron-builder --win"
+  },
+  "build": {
+    "appId": "com.calculusgym.app",
+    "productName": "Calculus Gym",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "icon.ico",
+      "app/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Calculus Gym",
+      "artifactName": "Calculus-Gym-Setup-${version}.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  }
+}

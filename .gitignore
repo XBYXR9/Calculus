@@ -19,3 +19,8 @@ course/
 *.log
 .env*
 coverage/
+
+# desktop app build output
+desktop/app/
+desktop/dist/
+desktop/node_modules/

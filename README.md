@@ -17,6 +17,18 @@ npx expo start
 
 Review reminders use local notifications. They work in a development build (`npx expo run:ios` / `npx expo run:android`). Expo Go limits notifications on Android, but everything else works there.
 
+## Windows app
+
+A real Windows app (own window, Start menu and desktop shortcut, works fully offline):
+
+```bash
+cd desktop
+npm install
+npm run dist
+```
+
+This writes `desktop/dist/Calculus-Gym-Setup-1.0.0.exe`. Run it to install. Windows may show a SmartScreen warning because the installer is not code signed: click "More info", then "Run anyway". Progress is stored inside the app, separate from the browser version. `npm start` in `desktop/` runs it without installing.
+
 ## What is inside
 
 | Area | Where |
